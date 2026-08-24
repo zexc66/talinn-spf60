@@ -1,457 +1,906 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TALINN — Sun Protection Cream SPF 60 | High-End Skincare</title>
-  <meta name="description" content="Talinn Sun Protection Cream SPF 60. Restrained, editorial, tactile solar defense with non-comedogenic lipids and zero white cast.">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☀️</text></svg>">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TALINN — Sun Protection Cream SPF 60 | High-End Skincare</title>
+    <meta
+      name="description"
+      content="Talinn Sun Protection Cream SPF 60. Restrained, editorial, tactile solar defense with non-comedogenic lipids and zero white cast."
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="/images/hero.jpg"
+      fetchpriority="high"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☀️</text></svg>"
+    />
+  </head>
+  <body>
+    <!-- SVG Noise Filter Overlay -->
+    <svg class="grain-overlay" xmlns="http://www.w3.org/2000/svg">
+      <filter id="noiseFilter">
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency="0.8"
+          numOctaves="3"
+          stitchTiles="stitch"
+        />
+        <feColorMatrix
+          type="matrix"
+          values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.18 0"
+        />
+      </filter>
+      <rect width="100%" height="100%" filter="url(#noiseFilter)" />
+    </svg>
+    <div class="vignette-overlay"></div>
 
-  <!-- SVG Noise Filter Overlay -->
-  <svg class="grain-overlay" xmlns="http://www.w3.org/2000/svg">
-    <filter id="noiseFilter">
-      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/>
-      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.18 0"/>
-    </filter>
-    <rect width="100%" height="100%" filter="url(#noiseFilter)"/>
-  </svg>
-  <div class="vignette-overlay"></div>
-
-  <!-- Preloader Curtain -->
-  <div id="preloader">
-    <div class="preloader-header">
-      <span>TALINN LABS</span>
-      <span>PARIS / ZÜRICH</span>
-    </div>
-    <div class="preloader-center">
-      <h1 class="preloader-title">TALINN <span>/ SPF 60</span></h1>
-    </div>
-    <div class="preloader-footer">
-      <div>
-        <p class="eyebrow" style="margin-bottom: 0.2rem; color: var(--color-peach);">SOLAR ARCHITECTURE</p>
-        <p style="font-size: 0.75rem; opacity: 0.7;">INITIALIZING STERILE SHIELD</p>
+    <!-- Preloader Curtain -->
+    <div id="preloader">
+      <div class="preloader-header">
+        <span>TALINN LABS</span>
+        <span>PARIS / ZÜRICH</span>
       </div>
-      <div id="preloader-counter" class="preloader-counter">00</div>
-    </div>
-  </div>
-
-  <!-- Header Navigation -->
-  <header class="header-nav">
-    <a href="#" class="brand-logo">TALINN</a>
-    <div class="nav-controls">
-      <button id="btn-sound-toggle" class="nav-btn" aria-label="Toggle Sound">
-        <div class="audio-eq paused">
-          <span></span><span></span><span></span>
+      <div class="preloader-center">
+        <h1 class="preloader-title">TALINN <span>/ SPF 60</span></h1>
+      </div>
+      <div class="preloader-footer">
+        <div>
+          <p
+            class="eyebrow"
+            style="margin-bottom: 0.2rem; color: var(--color-peach)"
+          >
+            SOLAR ARCHITECTURE
+          </p>
+          <p style="font-size: 0.75rem; opacity: 0.7">
+            INITIALIZING STERILE SHIELD
+          </p>
         </div>
-        <span id="sound-status-text">AUDIO OFF</span>
-      </button>
-      <button class="nav-btn btn-bag js-open-drawer">
-        RESERVE SPF 60
-      </button>
+        <div id="preloader-counter" class="preloader-counter">00</div>
+      </div>
     </div>
-  </header>
 
-  <!-- Main Hero Section -->
-  <main>
-    <section class="hero-section">
-      <div class="hero-grid">
-        
-        <!-- Left: Product Shot + Hotspots -->
-        <div class="hero-image-wrapper">
-          <div class="hero-img-container swatch-dewy">
-            <img src="/images/hero.jpg" alt="Talinn Sun Protection Cream SPF 60 Tube" class="hero-img">
-            
-            <!-- Hotspot 1: Broad Spectrum SPF 60 -->
-            <div class="hotspot" style="top: 25%; left: 45%;">
-              <div class="hotspot-pin" tabindex="0" role="button" aria-label="Inspect SPF 60 PA++++ detail">
-                <div class="hotspot-pin-dot"></div>
+    <!-- Header Navigation -->
+    <header class="header-nav">
+      <a href="#" class="brand-logo">TALINN</a>
+      <div class="nav-controls">
+        <button id="btn-sound-toggle" class="nav-btn" aria-label="Toggle Sound">
+          <div class="audio-eq paused">
+            <span></span><span></span><span></span>
+          </div>
+          <span id="sound-status-text">AUDIO OFF</span>
+        </button>
+        <button class="nav-btn btn-bag js-open-drawer">RESERVE SPF 60</button>
+      </div>
+    </header>
+
+    <!-- Main Hero Section -->
+    <main>
+      <section class="hero-section">
+        <div class="hero-grid">
+          <!-- Left: Product Shot + Hotspots -->
+          <div class="hero-image-wrapper">
+            <div class="hero-img-container swatch-dewy">
+              <img
+                src="/images/hero.jpg"
+                alt="Talinn Sun Protection Cream SPF 60 Tube"
+                class="hero-img"
+                fetchpriority="high"
+              />
+
+              <!-- Hotspot 1: Broad Spectrum SPF 60 -->
+              <div class="hotspot" style="top: 25%; left: 45%">
+                <div
+                  class="hotspot-pin"
+                  tabindex="0"
+                  role="button"
+                  aria-label="Inspect SPF 60 PA++++ detail"
+                >
+                  <div class="hotspot-pin-dot"></div>
+                </div>
+                <div class="hotspot-tooltip">
+                  <span class="tooltip-tag">SHIELD COMPLEX</span>
+                  <h4 class="tooltip-title">SPF 60 PA++++</h4>
+                  <p class="tooltip-desc">
+                    Blocks 98.3% of solar radiation across broad UVA/UVB
+                    wavelengths.
+                  </p>
+                </div>
               </div>
-              <div class="hotspot-tooltip">
-                <span class="tooltip-tag">SHIELD COMPLEX</span>
-                <h4 class="tooltip-title">SPF 60 PA++++</h4>
-                <p class="tooltip-desc">Blocks 98.3% of solar radiation across broad UVA/UVB wavelengths.</p>
+
+              <!-- Hotspot 2: Non-Comedogenic Lipids -->
+              <div class="hotspot" style="top: 55%; left: 60%">
+                <div
+                  class="hotspot-pin"
+                  tabindex="0"
+                  role="button"
+                  aria-label="Inspect non-comedogenic lipids detail"
+                >
+                  <div class="hotspot-pin-dot"></div>
+                </div>
+                <div class="hotspot-tooltip">
+                  <span class="tooltip-tag">BIO-COMPATIBLE</span>
+                  <h4 class="tooltip-title">Non-Comedogenic</h4>
+                  <p class="tooltip-desc">
+                    Pure squalane lipids nourish without clogging sensitive skin
+                    pores.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Hotspot 3: Hypoallergenic Barrier -->
+              <div class="hotspot" style="top: 75%; left: 35%">
+                <div
+                  class="hotspot-pin"
+                  tabindex="0"
+                  role="button"
+                  aria-label="Inspect hypoallergenic barrier detail"
+                >
+                  <div class="hotspot-pin-dot"></div>
+                </div>
+                <div class="hotspot-tooltip">
+                  <span class="tooltip-tag">CALMING AGENT</span>
+                  <h4 class="tooltip-title">Hypoallergenic</h4>
+                  <p class="tooltip-desc">
+                    Colloidal oat & bisabolol neutralize dermal heat and
+                    inflammation.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Editorial Typography & Swatch Switcher -->
+          <div class="hero-content">
+            <span class="eyebrow">HIGH-PERFORMANCE SOLAR CARE</span>
+            <h1 class="hero-title">
+              <span>Tactile</span><br />
+              <span>Dermal</span><br />
+              <span><em>Protection.</em></span>
+            </h1>
+            <p class="hero-lead">
+              An ultra-refined SPF 60 sun protection cream engineered with zero
+              white cast, restorative peptide lipids, and a weightless satin
+              veil finish.
+            </p>
+
+            <!-- Feature 2: Swatch Switcher -->
+            <div class="swatch-switcher">
+              <span class="swatch-label">SELECT FORMULA FINISH</span>
+              <div class="swatch-options">
+                <button class="swatch-btn active" data-swatch="dewy">
+                  <span class="dot"></span> Dewy Glow
+                </button>
+                <button class="swatch-btn" data-swatch="matte">
+                  <span class="dot"></span> Matte Touch
+                </button>
+                <button class="swatch-btn" data-swatch="sensitive">
+                  <span class="dot"></span> Sensitive
+                </button>
+              </div>
+              <div style="margin-top: 0.6rem">
+                <h4
+                  id="active-swatch-name"
+                  style="
+                    font-family: var(--font-subheading);
+                    font-size: 1rem;
+                    color: var(--color-terracotta);
+                  "
+                >
+                  Dewy Glow Finish
+                </h4>
+                <p
+                  id="active-swatch-desc"
+                  style="
+                    font-size: 0.8rem;
+                    color: var(--color-charcoal-muted);
+                    max-width: 400px;
+                    margin-top: 0.2rem;
+                  "
+                >
+                  Infused with botanical squalane & hyaluronic micro-spheres for
+                  radiant, light-reflective hydration.
+                </p>
               </div>
             </div>
 
-            <!-- Hotspot 2: Non-Comedogenic Lipids -->
-            <div class="hotspot" style="top: 55%; left: 60%;">
-              <div class="hotspot-pin" tabindex="0" role="button" aria-label="Inspect non-comedogenic lipids detail">
-                <div class="hotspot-pin-dot"></div>
-              </div>
-              <div class="hotspot-tooltip">
-                <span class="tooltip-tag">BIO-COMPATIBLE</span>
-                <h4 class="tooltip-title">Non-Comedogenic</h4>
-                <p class="tooltip-desc">Pure squalane lipids nourish without clogging sensitive skin pores.</p>
-              </div>
+            <div class="hero-actions">
+              <button class="btn-primary js-open-drawer">
+                ACQUIRE SPF 60 <span>— $68</span>
+              </button>
             </div>
-
-            <!-- Hotspot 3: Hypoallergenic Barrier -->
-            <div class="hotspot" style="top: 75%; left: 35%;">
-              <div class="hotspot-pin" tabindex="0" role="button" aria-label="Inspect hypoallergenic barrier detail">
-                <div class="hotspot-pin-dot"></div>
-              </div>
-              <div class="hotspot-tooltip">
-                <span class="tooltip-tag">CALMING AGENT</span>
-                <h4 class="tooltip-title">Hypoallergenic</h4>
-                <p class="tooltip-desc">Colloidal oat & bisabolol neutralize dermal heat and inflammation.</p>
-              </div>
-            </div>
-
           </div>
         </div>
+      </section>
 
-        <!-- Right: Editorial Typography & Swatch Switcher -->
-        <div class="hero-content">
-          <span class="eyebrow">HIGH-PERFORMANCE SOLAR CARE</span>
-          <h1 class="hero-title">
-            <span>Tactile</span><br>
-            <span>Dermal</span><br>
-            <span><em>Protection.</em></span>
-          </h1>
-          <p class="hero-lead">
-            An ultra-refined SPF 60 sun protection cream engineered with zero white cast, restorative peptide lipids, and a weightless satin veil finish.
-          </p>
-
-          <!-- Feature 2: Swatch Switcher -->
-          <div class="swatch-switcher">
-            <span class="swatch-label">SELECT FORMULA FINISH</span>
-            <div class="swatch-options">
-              <button class="swatch-btn active" data-swatch="dewy">
-                <span class="dot"></span> Dewy Glow
-              </button>
-              <button class="swatch-btn" data-swatch="matte">
-                <span class="dot"></span> Matte Touch
-              </button>
-              <button class="swatch-btn" data-swatch="sensitive">
-                <span class="dot"></span> Sensitive
-              </button>
+      <!-- Editorial Storytelling Section -->
+      <section
+        style="padding: 8rem 3.5rem; background: var(--color-cream-deep)"
+      >
+        <div
+          style="
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+          "
+        >
+          <div>
+            <span class="eyebrow">PRECISION DISPENSING</span>
+            <h2
+              style="
+                font-family: var(--font-display);
+                font-size: 3.5rem;
+                line-height: 0.95;
+                margin-bottom: 1.5rem;
+              "
+            >
+              Formulated for Dermal Radiance.
+            </h2>
+            <p
+              style="
+                font-size: 1.05rem;
+                color: var(--color-charcoal-muted);
+                line-height: 1.6;
+                margin-bottom: 2rem;
+              "
+            >
+              Designed to melt effortlessly into skin upon application. Talinn
+              pairs pharmaceutical-grade solar filters with botanical soothing
+              agents to defend against photoaging without compromising sensory
+              pleasure.
+            </p>
+            <div
+              style="
+                display: flex;
+                gap: 2rem;
+                border-top: 1px solid var(--color-glass-border);
+                padding-top: 1.5rem;
+              "
+            >
+              <div>
+                <div
+                  style="
+                    font-family: var(--font-subheading);
+                    font-size: 2.2rem;
+                    color: var(--color-terracotta);
+                  "
+                >
+                  98.3%
+                </div>
+                <div
+                  style="
+                    font-size: 0.7rem;
+                    letter-spacing: 0.2em;
+                    text-transform: uppercase;
+                  "
+                >
+                  UVA / UVB FILTRATION
+                </div>
+              </div>
+              <div>
+                <div
+                  style="
+                    font-family: var(--font-subheading);
+                    font-size: 2.2rem;
+                    color: var(--color-terracotta);
+                  "
+                >
+                  0.00
+                </div>
+                <div
+                  style="
+                    font-size: 0.7rem;
+                    letter-spacing: 0.2em;
+                    text-transform: uppercase;
+                  "
+                >
+                  WHITE CAST RESIDUE
+                </div>
+              </div>
             </div>
-            <div style="margin-top: 0.6rem;">
-              <h4 id="active-swatch-name" style="font-family: var(--font-subheading); font-size: 1rem; color: var(--color-terracotta);">Dewy Glow Finish</h4>
-              <p id="active-swatch-desc" style="font-size: 0.8rem; color: var(--color-charcoal-muted); max-width: 400px; margin-top: 0.2rem;">
-                Infused with botanical squalane & hyaluronic micro-spheres for radiant, light-reflective hydration.
+          </div>
+          <div
+            style="
+              position: relative;
+              border-radius: 20px;
+              overflow: hidden;
+              box-shadow: 0 25px 50px rgba(0, 0, 0, 0.1);
+            "
+          >
+            <img
+              src="/images/function.jpg"
+              alt="Dispensing Talinn Sunscreen Cream"
+              style="
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+              "
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature 5: Exploded 3D Formula Layers Section -->
+      <section class="exploded-section">
+        <div class="section-header">
+          <span class="eyebrow">MOLECULAR ARCHITECTURE</span>
+          <h2 class="section-title">Exploded 3D Formula Stack.</h2>
+          <p class="section-subtitle">
+            Explore the 4 synergistic dermal defense layers engineered into
+            every droplet of Talinn SPF 60.
+          </p>
+          <button
+            id="btn-explode-toggle"
+            class="btn-primary"
+            style="margin-top: 2rem; padding: 0.8rem 2rem; font-size: 0.75rem"
+          >
+            Explode 3D Formula Stack
+          </button>
+        </div>
+
+        <div class="exploded-container">
+          <div class="exploded-stage">
+            <div id="exploded-stack" class="exploded-stack">
+              <div class="exploded-layer">
+                <span class="layer-num">01</span>
+                <div class="layer-info">
+                  <h4>UV Filter Complex</h4>
+                  <p>Broad Spectrum Photostable Shield</p>
+                </div>
+              </div>
+
+              <div class="exploded-layer">
+                <span class="layer-num">02</span>
+                <div class="layer-info">
+                  <h4>Non-Comedogenic Base</h4>
+                  <p>Pure Botanical Squalane & Ceramide III</p>
+                </div>
+              </div>
+
+              <div class="exploded-layer">
+                <span class="layer-num">03</span>
+                <div class="layer-info">
+                  <h4>Hypoallergenic Barrier</h4>
+                  <p>5% Colloidal Oat & Bisabolol Extract</p>
+                </div>
+              </div>
+
+              <div class="exploded-layer">
+                <span class="layer-num">04</span>
+                <div class="layer-info">
+                  <h4>Featherweight Finish</h4>
+                  <p>Micro-Silica Satin Diffusion Matrix</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="exploded-details">
+            <div class="exploded-card active">
+              <span
+                class="eyebrow"
+                style="margin-bottom: 0.5rem; display: block"
+                >LAYER 01 — SURFACE</span
+              >
+              <h3
+                style="
+                  font-family: var(--font-subheading);
+                  font-size: 1.5rem;
+                  margin-bottom: 0.5rem;
+                "
+              >
+                Photostable UV Filter Matrix
+              </h3>
+              <p
+                style="
+                  font-size: 0.88rem;
+                  color: var(--color-charcoal-muted);
+                  line-height: 1.5;
+                "
+              >
+                Advanced organic solar filters absorb and reflect harmful
+                radiation before penetrating dermal layers, maintaining 100%
+                stability under intense sunlight.
+              </p>
+            </div>
+
+            <div class="exploded-card">
+              <span
+                class="eyebrow"
+                style="margin-bottom: 0.5rem; display: block"
+                >LAYER 02 — HYDRATION</span
+              >
+              <h3
+                style="
+                  font-family: var(--font-subheading);
+                  font-size: 1.5rem;
+                  margin-bottom: 0.5rem;
+                "
+              >
+                Bio-Lipid Barrier Matrix
+              </h3>
+              <p
+                style="
+                  font-size: 0.88rem;
+                  color: var(--color-charcoal-muted);
+                  line-height: 1.5;
+                "
+              >
+                Identical to natural dermal lipids, this layer restores skin
+                barrier integrity while sealing in deep moisture throughout
+                solar exposure.
+              </p>
+            </div>
+
+            <div class="exploded-card">
+              <span
+                class="eyebrow"
+                style="margin-bottom: 0.5rem; display: block"
+                >LAYER 03 — SOOTHING</span
+              >
+              <h3
+                style="
+                  font-family: var(--font-subheading);
+                  font-size: 1.5rem;
+                  margin-bottom: 0.5rem;
+                "
+              >
+                Calming Botanical Core
+              </h3>
+              <p
+                style="
+                  font-size: 0.88rem;
+                  color: var(--color-charcoal-muted);
+                  line-height: 1.5;
+                "
+              >
+                Neutralizes free radicals and redness generated by infrared
+                heat, ensuring supreme comfort even for reactive skin.
+              </p>
+            </div>
+
+            <div class="exploded-card">
+              <span
+                class="eyebrow"
+                style="margin-bottom: 0.5rem; display: block"
+                >LAYER 04 — TEXTURE</span
+              >
+              <h3
+                style="
+                  font-family: var(--font-subheading);
+                  font-size: 1.5rem;
+                  margin-bottom: 0.5rem;
+                "
+              >
+                Weightless Satin Diffusion
+              </h3>
+              <p
+                style="
+                  font-size: 0.88rem;
+                  color: var(--color-charcoal-muted);
+                  line-height: 1.5;
+                "
+              >
+                Light-scattering micro-spheres eliminate shine and white cast,
+                creating an invisible primer base for seamless makeup
+                application.
               </p>
             </div>
           </div>
+        </div>
+      </section>
 
-          <div class="hero-actions">
-            <button class="btn-primary js-open-drawer">
-              ACQUIRE SPF 60 <span>— $68</span>
+      <!-- Feature 6: Skin Protection Simulator Section -->
+      <section class="simulator-section">
+        <div class="simulator-wrapper">
+          <div class="section-header" style="margin-bottom: 3.5rem">
+            <span class="eyebrow">DERMAL TIMELINE SIMULATOR</span>
+            <h2 class="section-title">Solar Defense vs. Unprotected Skin.</h2>
+            <p class="section-subtitle">
+              Drag the timeline slider to observe 10 years of photoaging
+              prevention with Talinn SPF 60 protection.
+            </p>
+          </div>
+
+          <div class="simulator-grid">
+            <!-- Interactive Split Screen Viewer -->
+            <div class="sim-viewer">
+              <img
+                src="/images/macro.jpg"
+                alt="Talinn Protected Skin"
+                class="sim-img-protected"
+                loading="lazy"
+                decoding="async"
+              />
+              <img
+                src="/images/macro.jpg"
+                alt="Unprotected Skin Simulation"
+                class="sim-img-unprotected"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="sim-divider-line"></div>
+              <div class="sim-handle-knob">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M18 8L22 12L18 16M6 8L2 12L6 16" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Slider Controls & Metrics -->
+            <div class="sim-controls">
+              <div class="sim-timeline-slider">
+                <div
+                  style="
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                  "
+                >
+                  <span class="eyebrow" style="margin: 0"
+                    >EXPOSURE TIMELINE</span
+                  >
+                  <span
+                    id="sim-year-label"
+                    style="
+                      font-family: var(--font-subheading);
+                      font-size: 1.2rem;
+                      color: var(--color-terracotta);
+                    "
+                    >Day 1 (Baseline)</span
+                  >
+                </div>
+                <input
+                  type="range"
+                  id="sim-range"
+                  class="sim-slider-input"
+                  min="0"
+                  max="10"
+                  value="0"
+                  step="1"
+                />
+                <div
+                  style="
+                    display: flex;
+                    justify-content: space-between;
+                    font-size: 0.7rem;
+                    color: var(--color-charcoal-muted);
+                    letter-spacing: 0.15em;
+                  "
+                >
+                  <span>DAY 1</span>
+                  <span>YEAR 5</span>
+                  <span>YEAR 10</span>
+                </div>
+              </div>
+
+              <div class="sim-metrics-grid">
+                <div class="metric-box">
+                  <div id="sim-collagen-val" class="metric-val">99%</div>
+                  <div class="metric-label">COLLAGEN DENSITY</div>
+                </div>
+                <div class="metric-box">
+                  <div id="sim-uv-val" class="metric-val">98.3%</div>
+                  <div class="metric-label">UV DEFENSE SCORE</div>
+                </div>
+              </div>
+
+              <div
+                style="
+                  padding: 1.25rem;
+                  background: var(--color-white);
+                  border-radius: 14px;
+                  border: 1px solid rgba(232, 160, 108, 0.15);
+                "
+              >
+                <p
+                  style="
+                    font-size: 0.82rem;
+                    color: var(--color-charcoal-muted);
+                    line-height: 1.5;
+                  "
+                >
+                  <strong style="color: var(--color-charcoal)"
+                    >Clinical Finding:</strong
+                  >
+                  Continuous application of Talinn SPF 60 preserves dermal
+                  elasticity and reduces cellular oxidative damage by up to 94%
+                  over a 10-year span.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Editorial Photography Grid Showcase -->
+      <section style="padding: 8rem 3.5rem; background: var(--color-cream)">
+        <div style="max-width: 1440px; margin: 0 auto">
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem">
+            <div
+              style="
+                position: relative;
+                border-radius: 24px;
+                overflow: hidden;
+                aspect-ratio: 16/10;
+                box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+              "
+            >
+              <img
+                src="/images/flatlay.jpg"
+                alt="Talinn Flatlay Sandstone Photography"
+                style="width: 100%; height: 100%; object-fit: cover"
+                loading="lazy"
+                decoding="async"
+              />
+              <div
+                style="
+                  position: absolute;
+                  bottom: 2rem;
+                  left: 2rem;
+                  background: rgba(253, 251, 247, 0.85);
+                  backdrop-filter: blur(12px);
+                  padding: 1rem 1.5rem;
+                  border-radius: 12px;
+                "
+              >
+                <span
+                  class="eyebrow"
+                  style="margin: 0 0 0.2rem 0; display: block"
+                  >TACTILE SANDSTONE</span
+                >
+                <h4
+                  style="font-family: var(--font-subheading); font-size: 1.2rem"
+                >
+                  Natural Mineral Harmony
+                </h4>
+              </div>
+            </div>
+
+            <div
+              style="
+                position: relative;
+                border-radius: 24px;
+                overflow: hidden;
+                aspect-ratio: 16/10;
+                box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+              "
+            >
+              <img
+                src="/images/macro.jpg"
+                alt="Talinn Macro Texture"
+                style="width: 100%; height: 100%; object-fit: cover"
+                loading="lazy"
+                decoding="async"
+              />
+              <div
+                style="
+                  position: absolute;
+                  bottom: 2rem;
+                  left: 2rem;
+                  background: rgba(253, 251, 247, 0.85);
+                  backdrop-filter: blur(12px);
+                  padding: 1rem 1.5rem;
+                  border-radius: 12px;
+                "
+              >
+                <span
+                  class="eyebrow"
+                  style="margin: 0 0 0.2rem 0; display: block"
+                  >85MM MACRO LENS</span
+                >
+                <h4
+                  style="font-family: var(--font-subheading); font-size: 1.2rem"
+                >
+                  Ultra-Photorealistic Finish
+                </h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Feature 8: Stockist World Clocks Footer -->
+    <footer class="footer-section">
+      <div class="footer-grid">
+        <div>
+          <h2
+            style="
+              font-family: var(--font-display);
+              font-size: 3rem;
+              margin-bottom: 1rem;
+            "
+          >
+            TALINN
+          </h2>
+          <p
+            style="
+              font-size: 0.9rem;
+              opacity: 0.7;
+              max-width: 320px;
+              line-height: 1.6;
+              margin-bottom: 2rem;
+            "
+          >
+            High-performance luxury solar architecture for the modern dermal
+            connoisseur.
+          </p>
+          <span class="eyebrow" style="color: var(--color-peach)"
+            >GLOBAL FLAGSHIP STOCKISTS</span
+          >
+        </div>
+
+        <!-- Live World Clocks -->
+        <div class="world-clocks">
+          <div class="clock-card">
+            <div class="clock-city">PARIS (CET)</div>
+            <div id="clock-paris" class="clock-time">00:00:00</div>
+            <div id="status-paris" class="clock-status">
+              <span class="clock-status-dot"></span> OPEN BOUTIQUE
+            </div>
+          </div>
+
+          <div class="clock-card">
+            <div class="clock-city">TOKYO (JST)</div>
+            <div id="clock-tokyo" class="clock-time">00:00:00</div>
+            <div id="status-tokyo" class="clock-status">
+              <span class="clock-status-dot"></span> OPEN BOUTIQUE
+            </div>
+          </div>
+
+          <div class="clock-card">
+            <div class="clock-city">NEW YORK (EST)</div>
+            <div id="clock-ny" class="clock-time">00:00:00</div>
+            <div id="status-ny" class="clock-status">
+              <span class="clock-status-dot"></span> OPEN BOUTIQUE
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 TALINN LABS SWITZERLAND. ALL RIGHTS RESERVED.</p>
+        <p>SOLAR ARCHITECTURE — PARIS · ZÜRICH · TOKYO · NEW YORK</p>
+      </div>
+    </footer>
+
+    <!-- Feature 7: Checkout Drawer Modal -->
+    <div id="drawer-backdrop" class="drawer-backdrop">
+      <div class="drawer-panel">
+        <div>
+          <div class="drawer-header">
+            <h3 class="drawer-title">TALINN SPF 60</h3>
+            <button
+              id="drawer-close"
+              class="drawer-close"
+              aria-label="Close Drawer"
+            >
+              ✕
             </button>
           </div>
-        </div>
 
-      </div>
-    </section>
-
-    <!-- Editorial Storytelling Section -->
-    <section style="padding: 8rem 3.5rem; background: var(--color-cream-deep);">
-      <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center;">
-        <div>
-          <span class="eyebrow">PRECISION DISPENSING</span>
-          <h2 style="font-family: var(--font-display); font-size: 3.5rem; line-height: 0.95; margin-bottom: 1.5rem;">
-            Formulated for Dermal Radiance.
-          </h2>
-          <p style="font-size: 1.05rem; color: var(--color-charcoal-muted); line-height: 1.6; margin-bottom: 2rem;">
-            Designed to melt effortlessly into skin upon application. Talinn pairs pharmaceutical-grade solar filters with botanical soothing agents to defend against photoaging without compromising sensory pleasure.
-          </p>
-          <div style="display: flex; gap: 2rem; border-top: 1px solid var(--color-glass-border); padding-top: 1.5rem;">
-            <div>
-              <div style="font-family: var(--font-subheading); font-size: 2.2rem; color: var(--color-terracotta);">98.3%</div>
-              <div style="font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase;">UVA / UVB FILTRATION</div>
-            </div>
-            <div>
-              <div style="font-family: var(--font-subheading); font-size: 2.2rem; color: var(--color-terracotta);">0.00</div>
-              <div style="font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase;">WHITE CAST RESIDUE</div>
+          <!-- Size Picker -->
+          <div style="margin-top: 2rem">
+            <span class="eyebrow">1. SELECT VOLUME</span>
+            <div class="size-selector">
+              <div class="size-option active" data-size="50ml">
+                <strong>50 ml</strong>
+                <div
+                  style="font-size: 0.75rem; color: var(--color-charcoal-muted)"
+                >
+                  Standard Tube
+                </div>
+              </div>
+              <div class="size-option" data-size="100ml">
+                <strong>100 ml</strong>
+                <div
+                  style="font-size: 0.75rem; color: var(--color-charcoal-muted)"
+                >
+                  Studio Edition
+                </div>
+              </div>
+              <div class="size-option" data-size="15ml">
+                <strong>15 ml</strong>
+                <div
+                  style="font-size: 0.75rem; color: var(--color-charcoal-muted)"
+                >
+                  Travel Elixir
+                </div>
+              </div>
             </div>
           </div>
-        </div>
-        <div style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 25px 50px rgba(0,0,0,0.1);">
-          <img src="/images/function.jpg" alt="Dispensing Talinn Sunscreen Cream" style="width: 100%; height: 100%; object-fit: cover; display: block;">
-        </div>
-      </div>
-    </section>
 
-    <!-- Feature 5: Exploded 3D Formula Layers Section -->
-    <section class="exploded-section">
-      <div class="section-header">
-        <span class="eyebrow">MOLECULAR ARCHITECTURE</span>
-        <h2 class="section-title">Exploded 3D Formula Stack.</h2>
-        <p class="section-subtitle">
-          Explore the 4 synergistic dermal defense layers engineered into every droplet of Talinn SPF 60.
-        </p>
-        <button id="btn-explode-toggle" class="btn-primary" style="margin-top: 2rem; padding: 0.8rem 2rem; font-size: 0.75rem;">
-          Explode 3D Formula Stack
-        </button>
-      </div>
-
-      <div class="exploded-container">
-        <div class="exploded-stage">
-          <div id="exploded-stack" class="exploded-stack">
-            
-            <div class="exploded-layer">
-              <span class="layer-num">01</span>
-              <div class="layer-info">
-                <h4>UV Filter Complex</h4>
-                <p>Broad Spectrum Photostable Shield</p>
-              </div>
-            </div>
-
-            <div class="exploded-layer">
-              <span class="layer-num">02</span>
-              <div class="layer-info">
-                <h4>Non-Comedogenic Base</h4>
-                <p>Pure Botanical Squalane & Ceramide III</p>
-              </div>
-            </div>
-
-            <div class="exploded-layer">
-              <span class="layer-num">03</span>
-              <div class="layer-info">
-                <h4>Hypoallergenic Barrier</h4>
-                <p>5% Colloidal Oat & Bisabolol Extract</p>
-              </div>
-            </div>
-
-            <div class="exploded-layer">
-              <span class="layer-num">04</span>
-              <div class="layer-info">
-                <h4>Featherweight Finish</h4>
-                <p>Micro-Silica Satin Diffusion Matrix</p>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-        <div class="exploded-details">
-          <div class="exploded-card active">
-            <span class="eyebrow" style="margin-bottom: 0.5rem; display: block;">LAYER 01 — SURFACE</span>
-            <h3 style="font-family: var(--font-subheading); font-size: 1.5rem; margin-bottom: 0.5rem;">Photostable UV Filter Matrix</h3>
-            <p style="font-size: 0.88rem; color: var(--color-charcoal-muted); line-height: 1.5;">
-              Advanced organic solar filters absorb and reflect harmful radiation before penetrating dermal layers, maintaining 100% stability under intense sunlight.
+          <!-- Custom Initials Engraver -->
+          <div style="margin-top: 2rem">
+            <span class="eyebrow">2. CUSTOM MONOGRAM ENGRAVER</span>
+            <p
+              style="
+                font-size: 0.8rem;
+                color: var(--color-charcoal-muted);
+                margin-bottom: 0.5rem;
+              "
+            >
+              Laser engrave your custom initials onto the metal tube collar:
             </p>
-          </div>
+            <input
+              type="text"
+              id="engrave-input"
+              class="engrave-input"
+              maxlength="4"
+              placeholder="Enter initials (e.g. T.S.)"
+            />
 
-          <div class="exploded-card">
-            <span class="eyebrow" style="margin-bottom: 0.5rem; display: block;">LAYER 02 — HYDRATION</span>
-            <h3 style="font-family: var(--font-subheading); font-size: 1.5rem; margin-bottom: 0.5rem;">Bio-Lipid Barrier Matrix</h3>
-            <p style="font-size: 0.88rem; color: var(--color-charcoal-muted); line-height: 1.5;">
-              Identical to natural dermal lipids, this layer restores skin barrier integrity while sealing in deep moisture throughout solar exposure.
-            </p>
-          </div>
-
-          <div class="exploded-card">
-            <span class="eyebrow" style="margin-bottom: 0.5rem; display: block;">LAYER 03 — SOOTHING</span>
-            <h3 style="font-family: var(--font-subheading); font-size: 1.5rem; margin-bottom: 0.5rem;">Calming Botanical Core</h3>
-            <p style="font-size: 0.88rem; color: var(--color-charcoal-muted); line-height: 1.5;">
-              Neutralizes free radicals and redness generated by infrared heat, ensuring supreme comfort even for reactive skin.
-            </p>
-          </div>
-
-          <div class="exploded-card">
-            <span class="eyebrow" style="margin-bottom: 0.5rem; display: block;">LAYER 04 — TEXTURE</span>
-            <h3 style="font-family: var(--font-subheading); font-size: 1.5rem; margin-bottom: 0.5rem;">Weightless Satin Diffusion</h3>
-            <p style="font-size: 0.88rem; color: var(--color-charcoal-muted); line-height: 1.5;">
-              Light-scattering micro-spheres eliminate shine and white cast, creating an invisible primer base for seamless makeup application.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Feature 6: Skin Protection Simulator Section -->
-    <section class="simulator-section">
-      <div class="simulator-wrapper">
-        <div class="section-header" style="margin-bottom: 3.5rem;">
-          <span class="eyebrow">DERMAL TIMELINE SIMULATOR</span>
-          <h2 class="section-title">Solar Defense vs. Unprotected Skin.</h2>
-          <p class="section-subtitle">
-            Drag the timeline slider to observe 10 years of photoaging prevention with Talinn SPF 60 protection.
-          </p>
-        </div>
-
-        <div class="simulator-grid">
-          
-          <!-- Interactive Split Screen Viewer -->
-          <div class="sim-viewer">
-            <img src="/images/macro.jpg" alt="Talinn Protected Skin" class="sim-img-protected">
-            <img src="/images/macro.jpg" alt="Unprotected Skin Simulation" class="sim-img-unprotected">
-            <div class="sim-divider-line"></div>
-            <div class="sim-handle-knob">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M18 8L22 12L18 16M6 8L2 12L6 16"/>
-              </svg>
-            </div>
-          </div>
-
-          <!-- Slider Controls & Metrics -->
-          <div class="sim-controls">
-            <div class="sim-timeline-slider">
-              <div style="display: flex; justify-content: space-between; align-items: center;">
-                <span class="eyebrow" style="margin: 0;">EXPOSURE TIMELINE</span>
-                <span id="sim-year-label" style="font-family: var(--font-subheading); font-size: 1.2rem; color: var(--color-terracotta);">Day 1 (Baseline)</span>
-              </div>
-              <input type="range" id="sim-range" class="sim-slider-input" min="0" max="10" value="0" step="1">
-              <div style="display: flex; justify-content: space-between; font-size: 0.7rem; color: var(--color-charcoal-muted); letter-spacing: 0.15em;">
-                <span>DAY 1</span>
-                <span>YEAR 5</span>
-                <span>YEAR 10</span>
+            <!-- Live Engraving Label Preview -->
+            <div class="engraver-preview">
+              <div class="engraver-label-tube">
+                <span
+                  style="
+                    font-size: 0.65rem;
+                    letter-spacing: 0.2em;
+                    display: block;
+                    color: var(--color-terracotta-dark);
+                  "
+                  >TALINN SPECIAL EDITION</span
+                >
+                <span id="engraver-text" class="engraver-text">T.S.</span>
               </div>
             </div>
-
-            <div class="sim-metrics-grid">
-              <div class="metric-box">
-                <div id="sim-collagen-val" class="metric-val">99%</div>
-                <div class="metric-label">COLLAGEN DENSITY</div>
-              </div>
-              <div class="metric-box">
-                <div id="sim-uv-val" class="metric-val">98.3%</div>
-                <div class="metric-label">UV DEFENSE SCORE</div>
-              </div>
-            </div>
-
-            <div style="padding: 1.25rem; background: var(--color-white); border-radius: 14px; border: 1px solid rgba(232, 160, 108, 0.15);">
-              <p style="font-size: 0.82rem; color: var(--color-charcoal-muted); line-height: 1.5;">
-                <strong style="color: var(--color-charcoal);">Clinical Finding:</strong> Continuous application of Talinn SPF 60 preserves dermal elasticity and reduces cellular oxidative damage by up to 94% over a 10-year span.
-              </p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Editorial Photography Grid Showcase -->
-    <section style="padding: 8rem 3.5rem; background: var(--color-cream);">
-      <div style="max-width: 1440px; margin: 0 auto;">
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;">
-          <div style="position: relative; border-radius: 24px; overflow: hidden; aspect-ratio: 16/10; box-shadow: 0 20px 40px rgba(0,0,0,0.06);">
-            <img src="/images/flatlay.jpg" alt="Talinn Flatlay Sandstone Photography" style="width: 100%; height: 100%; object-fit: cover;">
-            <div style="position: absolute; bottom: 2rem; left: 2rem; background: rgba(253,251,247,0.85); backdrop-filter: blur(12px); padding: 1rem 1.5rem; border-radius: 12px;">
-              <span class="eyebrow" style="margin: 0 0 0.2rem 0; display: block;">TACTILE SANDSTONE</span>
-              <h4 style="font-family: var(--font-subheading); font-size: 1.2rem;">Natural Mineral Harmony</h4>
-            </div>
-          </div>
-
-          <div style="position: relative; border-radius: 24px; overflow: hidden; aspect-ratio: 16/10; box-shadow: 0 20px 40px rgba(0,0,0,0.06);">
-            <img src="/images/macro.jpg" alt="Talinn Macro Texture" style="width: 100%; height: 100%; object-fit: cover;">
-            <div style="position: absolute; bottom: 2rem; left: 2rem; background: rgba(253,251,247,0.85); backdrop-filter: blur(12px); padding: 1rem 1.5rem; border-radius: 12px;">
-              <span class="eyebrow" style="margin: 0 0 0.2rem 0; display: block;">85MM MACRO LENS</span>
-              <h4 style="font-family: var(--font-subheading); font-size: 1.2rem;">Ultra-Photorealistic Finish</h4>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Feature 8: Stockist World Clocks Footer -->
-  <footer class="footer-section">
-    <div class="footer-grid">
-      <div>
-        <h2 style="font-family: var(--font-display); font-size: 3rem; margin-bottom: 1rem;">TALINN</h2>
-        <p style="font-size: 0.9rem; opacity: 0.7; max-width: 320px; line-height: 1.6; margin-bottom: 2rem;">
-          High-performance luxury solar architecture for the modern dermal connoisseur.
-        </p>
-        <span class="eyebrow" style="color: var(--color-peach);">GLOBAL FLAGSHIP STOCKISTS</span>
-      </div>
-
-      <!-- Live World Clocks -->
-      <div class="world-clocks">
-        <div class="clock-card">
-          <div class="clock-city">PARIS (CET)</div>
-          <div id="clock-paris" class="clock-time">00:00:00</div>
-          <div id="status-paris" class="clock-status">
-            <span class="clock-status-dot"></span> OPEN BOUTIQUE
           </div>
         </div>
 
-        <div class="clock-card">
-          <div class="clock-city">TOKYO (JST)</div>
-          <div id="clock-tokyo" class="clock-time">00:00:00</div>
-          <div id="status-tokyo" class="clock-status">
-            <span class="clock-status-dot"></span> OPEN BOUTIQUE
+        <!-- Checkout Footer -->
+        <div
+          style="
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--color-cream-deep);
+          "
+        >
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              margin-bottom: 1.5rem;
+            "
+          >
+            <span class="eyebrow" style="margin: 0"
+              >TOTAL COMPLIMENTARY EXPRESS SHIPPING</span
+            >
+            <span
+              id="drawer-price-val"
+              style="
+                font-family: var(--font-subheading);
+                font-size: 2rem;
+                color: var(--color-terracotta);
+              "
+              >$68</span
+            >
           </div>
-        </div>
-
-        <div class="clock-card">
-          <div class="clock-city">NEW YORK (EST)</div>
-          <div id="clock-ny" class="clock-time">00:00:00</div>
-          <div id="status-ny" class="clock-status">
-            <span class="clock-status-dot"></span> OPEN BOUTIQUE
-          </div>
+          <button id="btn-add-to-cart" class="btn-primary" style="width: 100%">
+            ADD TO BAG
+          </button>
         </div>
       </div>
     </div>
 
-    <div class="footer-bottom">
-      <p>© 2026 TALINN LABS SWITZERLAND. ALL RIGHTS RESERVED.</p>
-      <p>SOLAR ARCHITECTURE — PARIS · ZÜRICH · TOKYO · NEW YORK</p>
-    </div>
-  </footer>
-
-  <!-- Feature 7: Checkout Drawer Modal -->
-  <div id="drawer-backdrop" class="drawer-backdrop">
-    <div class="drawer-panel">
-      <div>
-        <div class="drawer-header">
-          <h3 class="drawer-title">TALINN SPF 60</h3>
-          <button id="drawer-close" class="drawer-close" aria-label="Close Drawer">✕</button>
-        </div>
-
-        <!-- Size Picker -->
-        <div style="margin-top: 2rem;">
-          <span class="eyebrow">1. SELECT VOLUME</span>
-          <div class="size-selector">
-            <div class="size-option active" data-size="50ml">
-              <strong>50 ml</strong>
-              <div style="font-size: 0.75rem; color: var(--color-charcoal-muted);">Standard Tube</div>
-            </div>
-            <div class="size-option" data-size="100ml">
-              <strong>100 ml</strong>
-              <div style="font-size: 0.75rem; color: var(--color-charcoal-muted);">Studio Edition</div>
-            </div>
-            <div class="size-option" data-size="15ml">
-              <strong>15 ml</strong>
-              <div style="font-size: 0.75rem; color: var(--color-charcoal-muted);">Travel Elixir</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Custom Initials Engraver -->
-        <div style="margin-top: 2rem;">
-          <span class="eyebrow">2. CUSTOM MONOGRAM ENGRAVER</span>
-          <p style="font-size: 0.8rem; color: var(--color-charcoal-muted); margin-bottom: 0.5rem;">
-            Laser engrave your custom initials onto the metal tube collar:
-          </p>
-          <input type="text" id="engrave-input" class="engrave-input" maxlength="4" placeholder="Enter initials (e.g. T.S.)">
-
-          <!-- Live Engraving Label Preview -->
-          <div class="engraver-preview">
-            <div class="engraver-label-tube">
-              <span style="font-size: 0.65rem; letter-spacing: 0.2em; display: block; color: var(--color-terracotta-dark);">TALINN SPECIAL EDITION</span>
-              <span id="engraver-text" class="engraver-text">T.S.</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Checkout Footer -->
-      <div style="padding-top: 1.5rem; border-top: 1px solid var(--color-cream-deep);">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
-          <span class="eyebrow" style="margin: 0;">TOTAL COMPLIMENTARY EXPRESS SHIPPING</span>
-          <span id="drawer-price-val" style="font-family: var(--font-subheading); font-size: 2rem; color: var(--color-terracotta);">$68</span>
-        </div>
-        <button id="btn-add-to-cart" class="btn-primary" style="width: 100%;">
-          ADD TO BAG
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <script type="module" src="/src/main.js"></script>
-</body>
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>
