@@ -30,7 +30,9 @@ export function initExplodedLayers() {
 
   // Mouse Move Tilt Depth Effect
   const stage = document.querySelector('.exploded-stage');
-  if (stage) {
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (stage && !prefersReducedMotion) {
     stage.addEventListener('mousemove', (e) => {
       const rect = stage.getBoundingClientRect();
       const x = (e.clientX - rect.left) / rect.width - 0.5;

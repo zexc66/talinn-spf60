@@ -22,6 +22,13 @@ export function initHotspots() {
       pin.addEventListener('mouseenter', () => {
         soundEngine.playClick();
       });
+
+      pin.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          pin.click();
+        }
+      });
     }
   });
 

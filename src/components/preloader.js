@@ -12,7 +12,7 @@ export function initPreloader(onCompleteCallback) {
     duration: 2.2,
     ease: 'power2.inOut',
     onUpdate: () => {
-      counterEl.textContent = String(Math.floor(count.val)).padStart(2, '0');
+      counterEl.textContent = String(Math.min(99, Math.floor(count.val))).padStart(2, '0');
     },
     onComplete: () => {
       // Slide up curtain reveal

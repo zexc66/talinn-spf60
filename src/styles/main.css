@@ -320,6 +320,11 @@ body {
   transition: transform 0.3s ease, background 0.3s ease;
 }
 
+.hotspot-pin:focus-visible {
+  outline: 2px solid var(--color-terracotta);
+  outline-offset: 3px;
+}
+
 .hotspot-pin::before {
   content: '';
   position: absolute;
@@ -536,6 +541,7 @@ body {
   line-height: 0.92;
   margin-bottom: 1.5rem;
   font-weight: 400;
+  text-wrap: balance;
 }
 
 .section-subtitle {
@@ -566,7 +572,7 @@ body {
 .exploded-stack {
   position: relative;
   width: 320px;
-  height: 380px;
+  height: 440px;
   transform-style: preserve-3d;
   transform: rotateX(25deg) rotateY(-15deg);
   transition: transform 0.6s var(--ease-out-expo);
@@ -589,15 +595,15 @@ body {
   cursor: pointer;
 }
 
-.exploded-layer:nth-child(1) { transform: translateZ(120px); border-color: rgba(232, 160, 108, 0.6); }
-.exploded-layer:nth-child(2) { transform: translateZ(40px); }
-.exploded-layer:nth-child(3) { transform: translateZ(-40px); }
-.exploded-layer:nth-child(4) { transform: translateZ(-120px); }
+.exploded-layer:nth-child(1) { transform: translateY(0) translateZ(120px); border-color: rgba(232, 160, 108, 0.6); }
+.exploded-layer:nth-child(2) { transform: translateY(110px) translateZ(40px); }
+.exploded-layer:nth-child(3) { transform: translateY(220px) translateZ(-40px); }
+.exploded-layer:nth-child(4) { transform: translateY(330px) translateZ(-120px); }
 
-.exploded-stack.expanded .exploded-layer:nth-child(1) { transform: translateZ(240px); }
-.exploded-stack.expanded .exploded-layer:nth-child(2) { transform: translateZ(100px); }
-.exploded-stack.expanded .exploded-layer:nth-child(3) { transform: translateZ(-40px); }
-.exploded-stack.expanded .exploded-layer:nth-child(4) { transform: translateZ(-180px); }
+.exploded-stack.expanded .exploded-layer:nth-child(1) { transform: translateY(0) translateZ(240px); }
+.exploded-stack.expanded .exploded-layer:nth-child(2) { transform: translateY(115px) translateZ(100px); }
+.exploded-stack.expanded .exploded-layer:nth-child(3) { transform: translateY(230px) translateZ(-40px); }
+.exploded-stack.expanded .exploded-layer:nth-child(4) { transform: translateY(345px) translateZ(-180px); }
 
 .layer-num {
   font-family: var(--font-subheading);
@@ -667,6 +673,7 @@ body {
   border-radius: 20px;
   overflow: hidden;
   box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  touch-action: pan-y;
 }
 
 .sim-img-protected, .sim-img-unprotected {
@@ -991,6 +998,23 @@ body {
 @media (max-width: 640px) {
   .header-nav {
     padding: 1.25rem 1.5rem;
+  }
+  .brand-logo {
+    font-size: 1.4rem;
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+  .nav-controls {
+    gap: 1rem;
+  }
+  #sound-status-text {
+    display: none;
+  }
+  .btn-bag {
+    padding: 0.5rem 1rem;
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    white-space: nowrap;
   }
   .hero-title {
     font-size: 3.2rem;
